@@ -1,6 +1,6 @@
 {
-  "name": "better-auth",
-  "version": "1.0.0",
+  "name": "astc-cn-better-auth",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "tsx src/index.ts",
@@ -20,6 +20,12 @@
     "jsonwebtoken": "^9.0.3",
     "pg": "^8.16.0",
     "prisma": "^6.8.2"
+  },
+  "overrides": {
+    "proxy-addr": "2.0.8",
+    "cross-spawn": "^7.0.5",
+    "tar": "^7.5.19",
+    "qs": "^6.17.1"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
